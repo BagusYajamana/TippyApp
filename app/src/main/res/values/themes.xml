@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.tippyapp" parent="Theme.Material3.DayNight.NoActionBar">
+<!--        primary brand color-->
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">@color/darker_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+<!--        secondary brand color-->
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:colorBackground">@color/background_blue</item>
+    </style>
+
+<!--    <style name="Theme.TippyApp" parent="Base.Theme.TippyApp" />-->
+</resources>
